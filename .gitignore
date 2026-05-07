@@ -1,0 +1,21 @@
+# C build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Project binaries
+bolusa
+test_runner
+
+# Tournament/build markers
+.built
+.failed
+
+# Editor/OS noise
+.DS_Store
+*~
+.vscode/
+.idea/
